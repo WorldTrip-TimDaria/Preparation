@@ -54,6 +54,11 @@ html, body { margin: 0; background: var(--color-background); color: var(--color-
 .page-intro { font-size: var(--font-size-body); color: var(--color-text-muted); max-width: 44rem; margin: 0; line-height: 1.55; }
 .page-intro b { color: var(--color-text); font-variant-numeric: tabular-nums; }
 .page-kicker { font-size: var(--font-size-caption); color: var(--color-text-muted); margin: 0 0 var(--gap-extra-small); }
+/* Page status tag, e.g. <span class="page-status-tag is-done">Done</span> in a tab, shortcut title or page kicker */
+.page-status-tag { display: inline-block; margin-left: var(--gap-extra-small); padding: 0 0.5em; border-radius: 999px; font-family: var(--font-sans); font-size: var(--font-size-caption); font-weight: var(--font-weight-medium); line-height: 1.6; vertical-align: middle; }
+.page-kicker .page-status-tag { margin-left: 0; }
+.page-status-tag.is-done { color: var(--color-success); background: color-mix(in srgb, var(--color-success) 14%, var(--color-panel)); }
+.page-status-tag.is-done::before { content: "✓ "; }
 
 /* ===== Content pages (insurance, okinawa, expenses): sections and cards ===== */
 .content-page { font-family: var(--font-sans); }

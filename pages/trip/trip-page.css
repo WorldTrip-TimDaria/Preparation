@@ -37,6 +37,8 @@
 .trip-map-climate-dot { stroke: var(--color-text); stroke-width: 1; }
 .trip-map .chart-tooltip { width: max-content; max-width: min(340px, 90%); white-space: normal; }
 .trip-disease-toggles { display: flex; margin: var(--gap-small) 0 0; }
+.trip-vaccinations { display: flex; flex-wrap: wrap; align-items: center; gap: var(--gap-extra-small) var(--gap-medium); list-style: none; padding: 0; margin: var(--gap-small) 0; font-size: var(--font-size-caption); color: var(--color-text); }
+.trip-vaccinations-label { color: var(--color-text-muted); }
 .trip-climate-control { display: flex; align-items: flex-start; gap: var(--gap-small); margin-top: var(--gap-small); }
 .trip-climate-control .toggle-button-group { flex: none; margin: 0; }
 .trip-climate-slider { flex: 1; min-width: 0; }

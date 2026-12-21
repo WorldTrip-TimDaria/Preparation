@@ -25,7 +25,7 @@
   <button type="button" data-page="trip" aria-pressed="true">Trip</button>
   <button type="button" data-page="insurance" aria-pressed="false">Insurance</button>
   <button type="button" data-page="expenses" aria-pressed="false">Expenses</button>
-  <button type="button" data-page="storage-box" aria-pressed="false">Storage box</button>
+  <button type="button" data-page="storage-box" aria-pressed="false">Storage box <span class="page-status-tag is-done">Done</span></button>
 </nav>
 
 <!-- ===== PAGE: Trip (pages/trip/) ===== -->
@@ -43,7 +43,7 @@
       <span class="page-shortcut-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="page-shortcut-button" data-page="storage-box" id="storage-box-shortcut">
-      <span class="page-shortcut-text"><span class="page-shortcut-title">Storage box in Belgium</span><span class="page-shortcut-subtitle">Storage boxes compared by size and 12-month cost, and what we still have to check</span></span>
+      <span class="page-shortcut-text"><span class="page-shortcut-title">Storage box in Belgium <span class="page-status-tag is-done">Done</span></span><span class="page-shortcut-subtitle">Storage boxes compared by size and 12-month cost, and what we still have to check</span></span>
       <span class="page-shortcut-arrow" aria-hidden="true">→</span>
     </button>
   </header>
@@ -60,6 +60,13 @@
         <button type="button" data-disease="chikungunya" aria-pressed="false">Chikungunya</button>
         <button type="button" data-disease="malaria" aria-pressed="false">Malaria</button>
       </div>
+      <ul class="trip-vaccinations" aria-label="Vaccinations">
+        <li class="trip-vaccinations-label">Vaccinations</li>
+        <li>Rabies <span class="page-status-tag is-done">Done</span></li>
+        <li>Dengue <span class="page-status-tag is-done">Done</span></li>
+        <li>Japanese encephalitis <span class="page-status-tag is-done">Done</span></li>
+        <li>Yellow fever <span class="page-status-tag is-done">Done</span></li>
+      </ul>
       <div class="trip-climate-control">
         <div class="toggle-button-group"><button type="button" id="trip-climate-toggle" aria-pressed="false">Best season</button></div>
         <div class="trip-climate-slider">
@@ -609,6 +616,7 @@
 <!-- ===== PAGE: Storage box (pages/storage_box/) ===== -->
 <section class="page content-page" id="storage-box" hidden>
   <header class="page-header">
+    <p class="page-kicker"><span class="page-status-tag is-done">Done</span></p>
     <h1 class="page-title">Storage box in Belgium</h1>
     <p class="page-intro"><b data-draw="number_value" data-source="storage_box_totals" data-row="0" data-field="box_count">—</b> boxes with a price, from <b data-draw="number_value" data-source="storage_box_totals" data-row="0" data-field="brand_count">—</b> companies. Pick how to measure them and a size range to compare. From our comparison sheet (storage_boxes_belgium.xlsx).</p>
   </header>
