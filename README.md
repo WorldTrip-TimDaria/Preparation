@@ -155,7 +155,7 @@ Edit the data file (in any text editor, or a spreadsheet for the CSVs), then rel
 |---|---|
 | `stop` | order number, starting at 0 |
 | `city`, `country` | names shown on the page; `country` must match the map's country names to be shaded |
-| `chapter` | the story chapter the stop belongs to: `start`, `taiwan`, `japan`, `korea`, `thailand`, `laos`, `vietnam`, `australia`, `nz` |
+| `chapter` | the story chapter the stop belongs to: `start`, `taiwan`, `japan`, `china`, `korea`, `thailand`, `laos`, `vietnam`, `australia`, `nz` |
 | `lat`, `lon` | position on the map |
 | `arrive`, `depart` | `YYYY-MM-DD`; nights = depart − arrive |
 | `transport_in` | how we get there: `flight`, `train`, `bus` |
@@ -192,7 +192,9 @@ The "Best season" button under the map turns the layer on and enables the month 
 
 The place's level is the average across its sample cities, rounded, and capped at 4. `weather` averages the same cities, and "in parts" in `minus` means only some of them are affected. A country-level figure can hide big differences (Hanoi and Ho Chi Minh City, Darwin and Melbourne).
 
-Hazard sources: [JMA](https://www.data.jma.go.jp/yoho/typhoon/statistics/average/average.html) (Japan), [KMA](https://www.kma.go.kr/neng/biz/climate/climate-of-korea.do) and published counts (South Korea), [Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2025/06/27/2003839357) quoting the CWA and [Trip.com](https://fr.trip.com/guide/destination/quand-partir-taiwan.html) (Taiwan), [Vietnam Guide](https://vietnamguide.co.kr/en/blog/typhoons-in-vietnam), a commercial guide (Vietnam), [Bangkok Post](https://www.bangkokpost.com/news/general/1644276/north-air-quality-yet-to-improve) (smoke in northern Thailand, also applied to Laos), [BoM](https://media.bom.gov.au/releases/541/wet-season-fast-approaching-time-to-prepare) (Darwin and Cairns), [Myanmar DMH](https://www.moezala.gov.mm/node/80) (Yangon), and [press reports of PAGASA](https://www.pressreader.com/philippines/the-freeman/20181030/281625306299329) (Cebu). No hazard was collected for Cambodia, Papua New Guinea, Tasmania or New Zealand, so none is counted there.
+Hazard sources: [JMA](https://www.data.jma.go.jp/yoho/typhoon/statistics/average/average.html) (Japan), [KMA](https://www.kma.go.kr/neng/biz/climate/climate-of-korea.do) and published counts (South Korea), [Taipei Times](https://www.taipeitimes.com/News/taiwan/archives/2025/06/27/2003839357) quoting the CWA and [Trip.com](https://fr.trip.com/guide/destination/quand-partir-taiwan.html) (Taiwan), [Vietnam Guide](https://vietnamguide.co.kr/en/blog/typhoons-in-vietnam), a commercial guide (Vietnam), [Bangkok Post](https://www.bangkokpost.com/news/general/1644276/north-air-quality-yet-to-improve) (smoke in northern Thailand, also applied to Laos), [BoM](https://media.bom.gov.au/releases/541/wet-season-fast-approaching-time-to-prepare) (Darwin and Cairns), [Myanmar DMH](https://www.moezala.gov.mm/node/80) (Yangon), and [press reports of PAGASA](https://www.pressreader.com/philippines/the-freeman/20181030/281625306299329) (Cebu). No hazard was collected for Cambodia, China, Papua New Guinea, Tasmania or New Zealand, so none is counted there (Shanghai has typhoons from July to September).
+
+China (the Shanghai and Beijing regions) was added later from the Open-Meteo archive only: Où et Quand refused automated access. Its `on_best_list` is empty, so every month starts at 1, as if not on the list, and `temp_min` and `temp_max` are the average daily low and high. `plus` uses Comfortable for feels 15° to 30° without muggy air, and Dry for under 60 mm of rain.
 
 ### `pages/trip/trip-disease-risk.csv`: the disease layers on the map (one row per source and place)
 

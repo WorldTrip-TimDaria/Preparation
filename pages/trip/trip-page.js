@@ -235,7 +235,7 @@
     const listed = r.on_best_list === 'yes' ? ', a listed best month' : r.on_best_list === 'no' ? ', not a listed best month' : '';
     return [
       tooltipLine(`${MONTH_NAMES[tripMapState.climateMonth - 1]} in ${place.place}: ${CLIMATE_LEVELS[+r.level].label}`),
-      tooltipLine(`Où et Quand: ${r.temp_min}° to ${r.temp_max}°${listed}`, true),
+      tooltipLine(`${r.on_best_list ? 'Où et Quand' : 'Average low and high'}: ${r.temp_min}° to ${r.temp_max}°${listed}`, true),
       ...(r.weather ? [tooltipLine(r.weather, true)] : []),
       ...(r.plus ? [tooltipLine('+ ' + r.plus, true)] : []),
       ...(r.minus ? [tooltipLine('− ' + r.minus, true)] : []),
