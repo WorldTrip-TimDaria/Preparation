@@ -23,7 +23,7 @@
 <!-- ===== Tabs: data-page="<id of a <section class=page>>" ===== -->
 <nav class="page-tabs" aria-label="Pages">
   <button type="button" data-page="trip" aria-pressed="true">Trip</button>
-  <button type="button" data-page="insurance" aria-pressed="false">Insurance</button>
+  <button type="button" data-page="insurance" aria-pressed="false">Insurance <span class="page-status-tag is-done">Done</span></button>
   <button type="button" data-page="expenses" aria-pressed="false">Expenses</button>
   <button type="button" data-page="storage-box" aria-pressed="false">Storage box <span class="page-status-tag is-done">Done</span></button>
 </nav>
@@ -35,7 +35,7 @@
     <h1 class="page-title" id="top">World trip 2027</h1>
     <p class="page-intro">A first draft: <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="days">—</b> days, <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="countries">—</b> countries, about <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="km">—</b> km and roughly €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="budget">—</b> for the two of you. Our timing: Taiwan from 14 January to mid-February, Japan to the end of March, then a month each in Thailand, Laos, Vietnam and Australia, and New Zealand through August and September. Cities within each country and all costs are placeholders.</p>
     <button type="button" class="page-shortcut-button" data-page="insurance" id="insurance-shortcut">
-      <span class="page-shortcut-text"><span class="page-shortcut-title">Travel insurance</span><span class="page-shortcut-subtitle">What we need covered, insurers compared, prices and who still has to answer</span></span>
+      <span class="page-shortcut-text"><span class="page-shortcut-title">Travel insurance <span class="page-status-tag is-done">Done</span></span><span class="page-shortcut-subtitle">What we need covered, insurers compared, prices and who still has to answer</span></span>
       <span class="page-shortcut-arrow" aria-hidden="true">→</span>
     </button>
     <button type="button" class="page-shortcut-button" data-page="expenses" id="expenses-shortcut">
@@ -180,8 +180,9 @@
 <!-- ===== PAGE: Insurance (pages/insurance/) ===== -->
 <section class="page content-page" id="insurance" hidden>
   <header class="page-header">
+    <p class="page-kicker"><span class="page-status-tag is-done">Done</span></p>
     <h1 class="page-title">Travel insurance</h1>
-    <p class="page-intro">What we need covered, what each insurer offers, what it costs and who still has to answer. Taken from our Notion notes; prices and a few details from the web, with the source given.</p>
+    <p class="page-intro"><b>Decision: we went for AVA Pass.</b> Below is the research that led there: what we need covered, what each insurer offers, what it costs and who still had to answer. Taken from our Notion notes; prices and a few details from the web, with the source given.</p>
   </header>
 
   <h2 class="section-heading" id="insurance-needs">What we need</h2>
