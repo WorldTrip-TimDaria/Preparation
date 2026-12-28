@@ -9,7 +9,7 @@ stop,city,country,chapter,lat,lon,arrive,depart,transport_in,transport_eur,daily
 7,Kaohsiung,Taiwan,taiwan,22.627,120.301,2027-02-04,2027-02-06,train,10,100,from notes,,,
 8,Kenting,Taiwan,taiwan,21.946,120.797,2027-02-06,2027-02-09,bus,20,120,from notes,,,
 9,Taitung,Taiwan,taiwan,22.757,121.144,2027-02-09,2027-02-15,bus,30,110,from notes,,,
-10,Shanghai,China,china,31.230,121.474,2027-02-15,2027-02-22,flight,250,110,idea,,Visa-free entry for French and Belgian passports was set to end on 31 December 2026: check it is extended,
+10,Shanghai,China,china,31.230,121.474,2027-02-15,2027-02-22,flight,250,110,idea,,"No visa needed for our French passports: up to 30 days, extended to 31 December 2028",
 11,Xi'an,China,china,34.341,108.940,2027-02-22,2027-02-27,train,170,90,idea,,"High-speed train from Shanghai, about 6 to 7 hours. For the Terracotta Army and the old city walls",
 12,Beijing,China,china,39.904,116.407,2027-02-27,2027-03-08,train,140,100,idea,,"High-speed train from Xi'an, about 5 hours",
 13,Bangkok,Thailand,thailand,13.756,100.502,2027-03-08,2027-03-15,flight,400,90,idea,,,
