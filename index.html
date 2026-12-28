@@ -33,7 +33,7 @@
 <div class="trip-page-content">
   <header class="page-header">
     <h1 class="page-title" id="top">World trip 2027</h1>
-    <p class="page-intro">A first draft: <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="days">—</b> days, <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="countries">—</b> countries, about <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="km">—</b> km and roughly €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="budget">—</b> for the two of you. Our timing: Taiwan from 14 January to mid-February, Japan to the end of March, then a month each in Thailand, Laos, Vietnam and Australia, and New Zealand through August and September. Cities within each country and all costs are placeholders.</p>
+    <p class="page-intro">A first draft: <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="days">—</b> days, <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="countries">—</b> countries, about <b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="km">—</b> km and roughly €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="budget">—</b> for the two of you. Our timing: Taiwan from 14 January to mid-February, two weeks in China, then Thailand, Laos and Vietnam to mid-May, Australia in July, New Zealand through August and September, and Japan from 12 October to mid-November. Mid-May to the end of June is still open. Cities within each country and all costs are placeholders.</p>
     <button type="button" class="page-shortcut-button" data-page="insurance" id="insurance-shortcut">
       <span class="page-shortcut-text"><span class="page-shortcut-title">Travel insurance <span class="page-status-tag is-done">Done</span></span><span class="page-shortcut-subtitle">What we need covered, insurers compared, prices and who still has to answer</span></span>
       <span class="page-shortcut-arrow" aria-hidden="true">→</span>
@@ -89,8 +89,8 @@
     <div class="trip-chapters">
       <section class="trip-chapter is-active" data-chapter="all" id="chapter-route-overview">
         <p class="page-kicker">The route</p>
-        <h2>Brussels to New Zealand, through Asia</h2>
-        <p>Fly out of Brussels Zaventem, land in Taipei on 14 January, then Japan, two weeks in China, maybe two weeks in Seoul, Thailand, Laos, Vietnam and Australia, and finish with two months in New Zealand.</p>
+        <h2>Brussels to Japan, by way of New Zealand</h2>
+        <p>Fly out of Brussels Zaventem, land in Taipei on 14 January, then two weeks in China, Thailand, Laos, Vietnam, Australia, two months in New Zealand, and finish in Japan from 12 October, with maybe two weeks in Seoul after that. 17 May to 1 July and 30 September to 12 October are still open.</p>
         <p>Scroll to follow it leg by leg. Hover a dot on the map for its dates.</p>
       </section>
 
@@ -102,65 +102,46 @@
         <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="taiwan"></ol>
       </section>
 
-      <section class="trip-chapter" data-chapter="japan" id="chapter-japan">
-        <p class="page-kicker">Japan · mid-February to end of March</p>
-        <h2>Okinawa, Kyushu, then Kyoto</h2>
-        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=japan" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=japan" data-field="budget">—</b>: two weeks round Okinawa in a small campervan, then up through Kyushu, and Kyoto last before leaving Japan.</p>
-        <button type="button" class="page-shortcut-button is-compact" data-page="okinawa" id="okinawa-shortcut">
-          <span class="page-shortcut-text"><span class="page-shortcut-title">Okinawa campervan plan</span><span class="page-shortcut-subtitle">Island map, RV parks and free overnight spots, the loop and van prices</span></span>
-          <span class="page-shortcut-arrow" aria-hidden="true">→</span>
-        </button>
-        <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="japan"></ol>
-      </section>
-
       <section class="trip-chapter" data-chapter="china" id="chapter-china">
-        <p class="page-kicker">China · first half of April</p>
+        <p class="page-kicker">China · 15 February to 1 March</p>
         <h2>Shanghai, then Beijing by bullet train</h2>
-        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=china" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=china" data-field="budget">—</b>: a short flight from Kyoto to Shanghai, then the high-speed train north to Beijing (about 4.5 hours). Early April is mild and mostly dry in both cities, before Shanghai's June rains and Beijing's hot, wet summer. Qingming, a public holiday around 5 April, makes the sights busy for a few days. The two weeks come out of Chiang Mai.</p>
+        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=china" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=china" data-field="budget">—</b>: a flight from Taiwan to Shanghai, then the high-speed train north to Beijing (about 4.5 hours). Pack for winter: about 3 to 11° in Shanghai and -5 to 6° in Beijing. Trains can still be busy after Lunar New Year (6 February), so book them early.</p>
         <p>Check the visa: 30-day visa-free entry for French and Belgian passports was set to end on 31 December 2026.</p>
         <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="china"></ol>
       </section>
 
-      <section class="trip-chapter" data-chapter="korea" id="chapter-korea">
-        <p class="page-kicker">South Korea · optional</p>
-        <h2>Two weeks with a friend in Seoul</h2>
-        <p>If we go: <b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=korea" data-field="nights">—</b> nights straight after Beijing, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=korea" data-field="budget">—</b> on top of the main route, counting the detour flights. It isn't in the trip totals.</p>
-        <p>With the month plan as it is, those two weeks would come out of Thailand in April.</p>
-        <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="korea"></ol>
-      </section>
-
       <section class="trip-chapter" data-chapter="thailand" id="chapter-thailand">
-        <p class="page-kicker">Thailand · second half of April</p>
+        <p class="page-kicker">Thailand · first half of March</p>
         <h2>Bangkok, then the north</h2>
-        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=thailand" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=thailand" data-field="budget">—</b>. A week in Bangkok, then Chiang Mai, shortened to make room for China, where the volunteering placement sits for now (Thailand or Vietnam isn't decided). Songkran, the Thai New Year water festival, falls in mid-April.</p>
+        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=thailand" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=thailand" data-field="budget">—</b>. A week in Bangkok, then Chiang Mai, where the volunteering placement sits for now (Thailand or Vietnam isn't decided). March is the peak of the burning season in the north, so expect smoke in Chiang Mai.</p>
         <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="thailand"></ol>
       </section>
 
       <section class="trip-chapter" data-chapter="laos" id="chapter-laos">
-        <p class="page-kicker">Laos · May</p>
+        <p class="page-kicker">Laos · mid-March to mid-April</p>
         <h2>Down the country by road and rail</h2>
-        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=laos" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=laos" data-field="budget">—</b>: overland from Chiang Mai to Luang Prabang, then south by train to Vang Vieng and Vientiane.</p>
+        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=laos" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=laos" data-field="budget">—</b>: overland from Chiang Mai to Luang Prabang, then south by train to Vang Vieng and Vientiane. It is hot, with burning-season smoke, and Lao New Year falls in mid-April, while we are in Vientiane.</p>
         <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="laos"></ol>
       </section>
 
       <section class="trip-chapter" data-chapter="vietnam" id="chapter-vietnam">
-        <p class="page-kicker">Vietnam · June</p>
+        <p class="page-kicker">Vietnam · mid-April to mid-May</p>
         <h2>Hanoi to Ho Chi Minh City by train</h2>
         <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=vietnam" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=vietnam" data-field="budget">—</b>: three weeks down the coast by train, from Hanoi to Lan Ha Bay, Ninh Binh, the Phong Nha caves, Hue, Hoi An and Quy Nhon, with two more nights spent on sleeper trains. We finish in Ho Chi Minh City, which our notes flag as the cheapest place to fly on to Australia.</p>
-        <p>The days from 21 to 30 June are still open; for now they are counted in Ho Chi Minh City. Long train legs usually go on sale 60 days ahead (early April), so check the <a href="https://www.seat61.com/vietnam.htm" target="_blank" rel="noopener">train times</a> again then.</p>
+        <p>The days from 8 to 17 May are still open; for now they are counted in Ho Chi Minh City. Nothing is planned after that until Melbourne on 1 July. We are in Hoi An for the 30 April and 1 May holidays, so book that stay and the trains early. Long train legs usually go on sale 60 days ahead (late February), so check the <a href="https://www.seat61.com/vietnam.htm" target="_blank" rel="noopener">train times</a> again then.</p>
         <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="vietnam"></ol>
       </section>
 
       <section class="trip-chapter" data-chapter="australia" id="chapter-australia">
         <p class="page-kicker">Australia · July</p>
         <h2>Two weeks at Mark's in Melbourne, then Sydney</h2>
-        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=australia" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=australia" data-field="budget">—</b>. The first fortnight is at Mark's place in Melbourne, so it only counts food and outings; Sydney is still open. The long flight down from Vietnam is the second-biggest transport cost after the one out of Brussels.</p>
+        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=australia" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=australia" data-field="budget">—</b>. The first fortnight is at Mark's place in Melbourne, so it only counts food and outings; Sydney is still open. The long flight down from Vietnam is one of the biggest transport costs.</p>
         <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="australia"></ol>
       </section>
 
       <section class="trip-chapter" data-chapter="nz" id="chapter-nz">
-        <p class="page-kicker">New Zealand · August and September · the finish</p>
-        <h2>Two months to end on</h2>
+        <p class="page-kicker">New Zealand · August and September</p>
+        <h2>Two months, north to south</h2>
         <p>A <b data-draw="number_value" data-source="trip_travel_legs" data-where="to=Auckland" data-field="km">—</b> km hop across the Tasman to Auckland, then the South Island. <b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=nz" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=nz" data-field="budget">—</b> before any working-holiday income.</p>
         <button type="button" class="page-shortcut-button is-compact" data-page="nz-jobs" id="nz-jobs-shortcut">
           <span class="page-shortcut-text"><span class="page-shortcut-title">Working holiday jobs around Auckland</span><span class="page-shortcut-subtitle">The PVT visa, first-week paperwork, jobs for August and what we could earn</span></span>
@@ -173,10 +154,29 @@
         <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="nz"></ol>
       </section>
 
+      <section class="trip-chapter" data-chapter="japan" id="chapter-japan">
+        <p class="page-kicker">Japan · 12 October to mid-November · the finish</p>
+        <h2>Kyoto, Kyushu, then Okinawa</h2>
+        <p><b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=japan" data-field="nights">—</b> nights, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=japan" data-field="budget">—</b>: a five-day conference in Kyoto from 12 October, then down through Kyushu, and two weeks round Okinawa in a small campervan to end on. Typhoons are still possible in October.</p>
+        <button type="button" class="page-shortcut-button is-compact" data-page="okinawa" id="okinawa-shortcut">
+          <span class="page-shortcut-text"><span class="page-shortcut-title">Okinawa campervan plan</span><span class="page-shortcut-subtitle">Island map, RV parks and free overnight spots, the loop and van prices</span></span>
+          <span class="page-shortcut-arrow" aria-hidden="true">→</span>
+        </button>
+        <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="japan"></ol>
+      </section>
+
+      <section class="trip-chapter" data-chapter="korea" id="chapter-korea">
+        <p class="page-kicker">South Korea · optional</p>
+        <h2>Two weeks with a friend in Seoul</h2>
+        <p>If we go: <b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=korea" data-field="nights">—</b> nights straight after Okinawa, in the second half of November, about €<b data-draw="number_value" data-source="trip_totals_by_chapter" data-where="chapter=korea" data-field="budget">—</b> on top of the main route, counting the detour flights. It isn't in the trip totals.</p>
+        <p>It would come at the very end, so it takes no time from the other countries. Late November is dry but getting cold.</p>
+        <ol class="trip-stop-list" data-draw="trip_stop_list" data-source="trip_stays_with_nights" data-chapter="korea"></ol>
+      </section>
+
       <section class="trip-chapter" data-chapter="totals" id="chapter-money">
         <p class="page-kicker">The whole trip</p>
         <h2>Where the money goes</h2>
-        <p>Of roughly €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="budget">—</b>, €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="transport_eur">—</b> (<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="transport_share" data-fmt="pct">—</b>) is getting from place to place and €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="stay_eur">—</b> is the daily cost of being there, up to the end of September. The optional fortnight in Seoul would add about €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="optional_budget">—</b>.</p>
+        <p>Of roughly €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="budget">—</b>, €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="transport_eur">—</b> (<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="transport_share" data-fmt="pct">—</b>) is getting from place to place and €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="stay_eur">—</b> is the daily cost of being there, up to mid-November. The weeks still open and the flight home are not counted. The optional fortnight in Seoul would add about €<b data-draw="number_value" data-source="trip_overall_totals" data-row="0" data-field="optional_budget">—</b>.</p>
         <p>The long-haul flights are the lever: moving or dropping one changes the total more than trimming a daily allowance.</p>
       </section>
     </div>
@@ -322,7 +322,7 @@
 <!-- ===== PAGE: Okinawa campervan, no tab: opened from the Japan chapter (pages/okinawa/) ===== -->
 <section class="page content-page okinawa-page-container" id="okinawa" hidden>
   <header class="page-header">
-    <p class="page-kicker">Japan · 15 February to 1 March</p>
+    <p class="page-kicker">Japan · 1 to 15 November</p>
     <h1 class="page-title">Okinawa by campervan</h1>
     <p class="page-intro">Two weeks round the main island in a Daihatsu Hijet kei camper from Evertrail Okinawa, sleeping at campsites and RV parks, with three free nights by the sea and in a park. Pick-up and return at Evertrail's office in Okinawa City, about an hour by bus from Naha airport.</p>
   </header>
@@ -370,7 +370,7 @@
 
   <h2 class="section-heading" id="okinawa-hijet-rental">Renting the Hijet from Evertrail</h2>
   <ul class="okinawa-tips-list">
-    <li>Price isn't published: ask for a quote for 14 nights (15 February to 1 March 2027).</li>
+    <li>Price isn't published: ask for a quote for 14 nights (1 to 15 November 2027).</li>
     <li>Insurance is fully comprehensive; if we cause a crash we pay up to ¥300,000, or nothing with the optional waiver chosen at booking.</li>
     <li>Getting there: bus 111 or 117 from the airport, about an hour, ¥1,330 each; or Evertrail's shuttle at ¥10,000 for two, one way (10:30 to 16:00). Earliest pick-up 9:30.</li>
     <li>Cancellation: full refund 60 days or more before, then 80% (30–59 days), 60% (7–29 days) and less after.</li>

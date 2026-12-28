@@ -64,7 +64,7 @@
     title: 'Whole-trip totals',
     description: 'The main route: days from leaving the first stop to leaving the last (or reaching it, with no end date), countries after the start, summed distance and cost; optional stops counted apart.',
     fn: (stays, by_chapter) => {
-      const first = stays[0], last = stays[stays.length - 1];
+      const first = stays[0], last = stays.filter((s) => !s.optional).pop();
       const main = by_chapter.filter((c) => !c.optional), opt = by_chapter.filter((c) => c.optional);
       const transport_eur = main.reduce((t, c) => t + c.transport_eur, 0), stay_eur = main.reduce((t, c) => t + c.stay_eur, 0);
       return [{days: Math.round((Date.parse(last.depart || last.arrive) - Date.parse(first.depart)) / 864e5),

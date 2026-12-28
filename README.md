@@ -155,7 +155,7 @@ Edit the data file (in any text editor, or a spreadsheet for the CSVs), then rel
 |---|---|
 | `stop` | order number, starting at 0 |
 | `city`, `country` | names shown on the page; `country` must match the map's country names to be shaded |
-| `chapter` | the story chapter the stop belongs to: `start`, `taiwan`, `japan`, `china`, `korea`, `thailand`, `laos`, `vietnam`, `australia`, `nz` |
+| `chapter` | the story chapter the stop belongs to: `start`, `taiwan`, `china`, `thailand`, `laos`, `vietnam`, `australia`, `nz`, `japan`, `korea` |
 | `lat`, `lon` | position on the map |
 | `arrive`, `depart` | `YYYY-MM-DD`; nights = depart − arrive |
 | `transport_in` | how we get there: `flight`, `train`, `bus` |
@@ -289,7 +289,7 @@ If a header is renamed, the script stops and says which one is missing. To chang
 - **Real:**
   - the month in each country;
   - Brussels → Taipei on 14 Jan 2027 (bought, €1,146);
-  - Okinawa → Kyushu → Kyoto;
+  - the Kyoto conference from 12 October 2027 (5 days);
   - Melbourne at Mark's;
   - the insurance notes and the expenses;
   - the Okinawa fees and rental terms from the linked guides;
